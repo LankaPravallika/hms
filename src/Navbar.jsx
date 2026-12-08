@@ -1,27 +1,26 @@
 import React from 'react'
-import {Link,useNavigate} from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 function Navbar(){
-    const user=localStorage.getItem('hmsuser');
+    const user=localStorage.getItem('username');
     const navigate=useNavigate()
     function handleLogout(){
-        localStorage.removeItem('hmsuser');
-        navigate('/Login')
+        localStorage.removeItem('username');
+        navigate('/login')
     }
     return(
-        <div className='Navbar'><>
-            <Link to='/'>Home</Link>
-            <Link to='/Doctors'>Doctors</Link>
-            <Link to='/Patients'>Patients</Link></>
+        <div className='navbar'>
+            <Link to="/">Home</Link>
+            <Link to="/doctors">Doctors</Link>
+            <Link to="/patients">Patients</Link>
             {
                 user?
                 <>
                 <button onClick={handleLogout}>Logout</button>
-                <h4> {user}</h4>
+                <h4>{user}</h4>
                 </>
                 :
-            
-            <Link to='/Login'>Login</Link>
-}
+                <Link to="/login">Login</Link>
+            }
         </div>
     )
 }

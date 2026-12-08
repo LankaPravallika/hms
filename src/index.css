@@ -1,29 +1,45 @@
 *{
-  margin:0px;
+  margin: 0;
 }
-#card{
-  display:flex;
-  flex-direction:row;
-  justify-content:space-around;
-}
-#card div{
-  box-shadow:3px 4px 5px gray;
-  padding:20px;
-  background-color: burlywood;
-  
-}
-.Navbar{
-  display:flex;
-  flex-direction :center;
+.navbar{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
   justify-content: space-around;
-  padding:20px;
-  background-color: gray;
+  background-color: rgb(4, 4, 71);
+  padding: 20px;
 }
-
-.Navbar a {
+.navbar a {
     color: white;
     text-decoration: none;
     font-size: 18px;
     font-weight: bold;
     padding: 8px 15px;
+}
+.navbar h4{
+  color: white;
+  font-weight: bold;
+}
+#card{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+#card div{
+  box-shadow: 3px 4px 5px gray;
+  padding: 20px;
+  border-radius: 10px;
+  width:350px;
+  background-color: rgb(178, 181, 183);
+}
+#card1{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+#card1 div{
+  box-shadow: 3px 4px 5px gray;
+  padding: 30px;
+  border-radius: 10px;
+  width: 300px;
 }

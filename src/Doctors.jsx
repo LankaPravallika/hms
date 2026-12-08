@@ -83,7 +83,7 @@ function handleEdit(doctorInfo){
         console.log("everytime i will work during filtering");
         return Doctors.filter((doctor)=>{
         return (doctor.name||"").toLowerCase().includes(search.toLowerCase())
-    });},[search])
+    });},[Doctors,search])
     return (
         <>
         <form onSubmit={handleSubmit}>
