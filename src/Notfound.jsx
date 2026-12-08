@@ -1,6 +1,6 @@
 import React from "react"
 import {Link,useNavigate} from 'react-router-dom'
-function NotFound(){
+function Notfound(){
     const navigate=useNavigate()
     return(
         <div>
@@ -9,4 +9,4 @@ function NotFound(){
         </div>
     )
 }
-export default NotFound
+export default Notfound
